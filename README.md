@@ -45,3 +45,6 @@ The project developed a Logistic Regression model to predict customer churn. Cla
 ## Author
 Althaf Hussain
 
+https://github.com/althaf7481
+
+
